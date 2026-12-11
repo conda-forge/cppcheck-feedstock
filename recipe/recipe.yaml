@@ -29,7 +29,7 @@ requirements:
     - pip
     - setuptools >=45
     - setuptools-scm >=3.4
-    - pcre
+    - pcre2
     - tinyxml2
   run:
     - pygments
