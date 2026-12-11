@@ -15,4 +15,4 @@ ninja install
 if errorlevel 1 exit 1
 cd ..
 set "SETUPTOOLS_SCM_PRETEND_VERSION=%PKG_VERSION%"
-%PREFIX%\python.exe -m pip install htmlreport\ --no-deps -vv
+%PREFIX%\python.exe -m pip install "%SRC_DIR%\reports\htmlreport" --no-deps -vv
