@@ -18,8 +18,8 @@ cxx_compiler_version:
 - '22'
 macos_machine:
 - arm64-apple-darwin20.0.0
-pcre:
-- '8'
+pcre2:
+- '10.49'
 pin_run_as_build:
   python:
     min_pin: x.x
