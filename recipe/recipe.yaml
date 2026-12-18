@@ -1,6 +1,6 @@
 context:
   name: cppcheck
-  version: "2.23.0"
+  version: "2.23.1"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/danmar/cppcheck/archive/${{ version }}.tar.gz
-  sha256: ea25fe22db2b8570f8a08b38ffd1d669ef08428a84e64a22089e5a9c5a1d17b6
+  sha256: 1d28cafa6605cb3cab438ba5f0437148ffc08686aa171fb662b7e1875f682618
 
 build:
   number: 0
